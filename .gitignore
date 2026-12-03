@@ -11,3 +11,6 @@
 # Local database dumps and backups
 *.sql
 *.tar.gz
+
+# txt files exported by this tooling
+repos*.txt
