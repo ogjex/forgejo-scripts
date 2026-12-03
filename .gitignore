@@ -1,0 +1,13 @@
+# Vim swap files
+*.swp
+*.swo
+*.swn
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Local database dumps and backups
+*.sql
+*.tar.gz
